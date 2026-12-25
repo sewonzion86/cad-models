@@ -1,0 +1,10 @@
+model,length_mm,width_mm,height_mm,volume_cm3,triangles,open_edges,solid_bodies,named_parts
+Centrifugal_Pump_Assembly,306.2,366.0,301.0,4840.7,84344,0,16,16
+Centrifugal_Pump_Cutaway,306.2,366.0,301.0,4251.7,48428,0,16,16
+Ball_Valve_DN50,270.0,152.0,187.0,1170.6,24046,0,10,10
+Ball_Valve_DN50_Section,270.0,76.0,187.0,585.3,12318,0,10,10
+Butterfly_Valve_DN50,161.2,175.0,164.0,501.9,9816,0,9,8
+Gate_Valve_DN50,190.0,190.0,356.0,2025.3,23492,0,21,11
+Gate_Valve_DN50_Section,190.0,95.0,356.0,1012.7,11946,0,17,11
+Industrial_Valve_Pack_DN50,290.0,830.0,356.0,3697.9,57354,0,40,29
+Quadcopter_Kit_450_Assembly,499.1,499.1,252.0,539.0,44194,0,83,63
