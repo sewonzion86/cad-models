@@ -1,10 +1,3 @@
-"""Check every model in this repository and list it in models.csv.
-
-For an STL file: is the surface closed, how large is the part, how much material is in it?
-For a STEP file: how many solid bodies and which named parts does it hold?
-
-python tools/check_models.py        (needs only numpy)
-"""
 import csv
 import re
 from pathlib import Path
@@ -16,7 +9,6 @@ FACET = np.dtype([("normal", "<f4", 3), ("corner", "<f4", (3, 3)), ("extra", "<u
 
 
 def read_stl(path):
-    """Corners of all triangles of a binary STL file, shape (n, 3, 3), in mm."""
     data = Path(path).read_bytes()
     n = int.from_bytes(data[80:84], "little")
     if len(data) != 84 + 50 * n:
@@ -25,7 +17,6 @@ def read_stl(path):
 
 
 def open_edges(tri):
-    """Number of edges that do not belong to an even number of triangles. A closed surface has none."""
     points, index = np.unique(np.round(tri.reshape(-1, 3), 4), axis=0, return_inverse=True)
     t = index.reshape(-1, 3)
     t = t[(t[:, 0] != t[:, 1]) & (t[:, 1] != t[:, 2]) & (t[:, 0] != t[:, 2])]
@@ -34,7 +25,6 @@ def open_edges(tri):
 
 
 def volume(tri):
-    """Enclosed volume in cm3: sum of the signed tetrahedra between each triangle and the origin."""
     return float(np.einsum("ij,ij->i", tri[:, 0], np.cross(tri[:, 1], tri[:, 2])).sum() / 6000)
 
 
@@ -43,7 +33,6 @@ def size(tri):
 
 
 def read_step(path):
-    """(number of solid bodies, names of the parts without the assembly itself)"""
     text = Path(path).read_text(errors="ignore")
     names = re.findall(r"PRODUCT\('([^']*)'", text)
     return len(re.findall(r"MANIFOLD_SOLID_BREP|BREP_WITH_VOIDS", text)), names[1:]

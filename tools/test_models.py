@@ -1,4 +1,3 @@
-"""Checks of the CAD files. They run on every push."""
 import numpy as np
 import pytest
 
@@ -30,7 +29,7 @@ def test_quadcopter_arms_and_propellers_are_symmetric():
 
 def test_volume_of_a_unit_cube():
     corner = np.array([[0, 0, 0], [1, 0, 0], [0, 1, 0], [0, 0, 1]], float) * 10
-    faces = [(0, 2, 1), (0, 1, 3), (0, 3, 2), (1, 2, 3)]                 # a corner cut from a 10 mm cube
+    faces = [(0, 2, 1), (0, 1, 3), (0, 3, 2), (1, 2, 3)]
     tri = np.array([[corner[i] for i in f] for f in faces])
     assert c.volume(tri) == pytest.approx(1 / 6)
     assert c.open_edges(tri) == 0
