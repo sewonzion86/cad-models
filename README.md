@@ -4,6 +4,8 @@
 
 Eight assemblies, modelled part by part with scripted CAD, and a set of practice parts from CATIA, SolidWorks and AutoCAD. Five of the assemblies come as STEP files for any CAD program, and as STL files that GitHub shows in 3D. Open one and turn it around with the mouse.
 
+**[Turn the models, take them apart and cut them open in the browser](https://sewonzion86.github.io/#cad)**
+
 <table>
 <tr>
 <td width="50%" valign="top">
