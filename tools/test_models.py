@@ -22,6 +22,13 @@ def test_the_valve_pack_holds_all_three_valves():
     assert ROWS["Industrial_Valve_Pack_DN50"]["volume_cm3"] == pytest.approx(single, rel=0.001)
 
 
+def test_the_radiator_has_the_same_parts_closed_and_open():
+    closed, opened = ROWS["Fan_Radiator_Stowed"], ROWS["Fan_Radiator_Deployed"]
+    assert closed["solid_bodies"] == opened["solid_bodies"] == 14
+    assert closed["volume_cm3"] == pytest.approx(opened["volume_cm3"], rel=0.002)
+    assert opened["width_mm"] > 1.5 * closed["width_mm"]
+
+
 def test_quadcopter_arms_and_propellers_are_symmetric():
     r = ROWS["Quadcopter_Kit_450_Assembly"]
     assert r["length_mm"] == pytest.approx(r["width_mm"], abs=0.5)

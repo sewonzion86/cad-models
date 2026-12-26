@@ -2,7 +2,7 @@
 
 [![tests](https://github.com/sewonzion86/cad-models/actions/workflows/tests.yml/badge.svg)](https://github.com/sewonzion86/cad-models/actions/workflows/tests.yml)
 
-Six mechanical assemblies, modelled part by part with scripted CAD. The pump, the valves and the quadcopter come as STEP files for any CAD program, and as STL files that GitHub shows in 3D. Open one and turn it around with the mouse.
+Eight assemblies, modelled part by part with scripted CAD, and a set of practice parts from CATIA, SolidWorks and AutoCAD. Five of the assemblies come as STEP files for any CAD program, and as STL files that GitHub shows in 3D. Open one and turn it around with the mouse.
 
 <table>
 <tr>
@@ -49,15 +49,37 @@ Fan, compressor and turbine stages inside a nacelle that is cut open along its l
 <a href="turbofan/images">Pictures</a>
 </td>
 </tr>
+<tr>
+<td valign="top">
+<img src="fan-hopper/images/front.jpg" alt="Hopper with a ducted fan on four legs" width="100%">
+<h3>Fan hopper</h3>
+A small vehicle that takes off and lands like a reusable rocket. The fan sits in two frames, and two servos tilt it to keep the balance. 27 bodies, 298 × 298 × 270 mm.<br>
+3D view: <a href="fan-hopper/Thrust_Vectoring_Hopper.stl">hopper</a> · <a href="fan-hopper/Thrust_Vectoring_Hopper.step">STEP</a> · <a href="fan-hopper/images/from_below.jpg">from below</a>
+</td>
+<td valign="top">
+<img src="fan-radiator/images/deployed.jpg" alt="Radiator with four blades, opened like a hand fan" width="100%">
+<h3>Fan radiator for a small satellite</h3>
+Four thin plates lie on top of each other during launch and open like a hand fan in orbit. The area that can give off heat grows from 23 to 84 cm² on each side.<br>
+3D view: <a href="fan-radiator/Fan_Radiator_Stowed.stl">closed</a> · <a href="fan-radiator/Fan_Radiator_Deployed.stl">open</a><br>
+STEP: <a href="fan-radiator/Fan_Radiator_Stowed.step">closed</a> · <a href="fan-radiator/Fan_Radiator_Deployed.step">open</a>
+</td>
+</tr>
 </table>
+
+## Practice parts
+
+Brackets, shafts and sheet metal from CATIA V5, and single parts from AutoCAD and SolidWorks. The files are in [practice-parts](practice-parts).
+
+![Fourteen practice parts](practice-parts/images/sheet.png)
 
 ## Checked files
 
 `tools/check_models.py` reads every STL and STEP file and writes [models.csv](models.csv).
 
-- All nine surfaces are closed.
+- All twelve surfaces are closed.
 - The two section models hold half the material of the complete valve, within 1%.
 - The valve pack holds exactly the material of the three single valves.
+- The radiator holds the same material closed and open, so no part is lost between the two positions.
 
 ```bash
 pip install -r requirements.txt
