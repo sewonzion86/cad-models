@@ -66,6 +66,22 @@ STEP: <a href="fan-radiator/Fan_Radiator_Stowed.step">closed</a> · <a href="fan
 </tr>
 </table>
 
+## Exact sizes
+
+| Model | Length × width × height (mm) | Material (cm³) | Solid bodies |
+|---|---|---:|---:|
+| [Centrifugal pump](centrifugal-pump/Centrifugal_Pump_Assembly.step) | 306.16 × 366.00 × 301.00 | 4,842 | 16 |
+| [Centrifugal pump, cut open](centrifugal-pump/Centrifugal_Pump_Cutaway.step) | 306.16 × 366.00 × 301.00 | 4,252 | 16 |
+| [Gate valve](dn50-valves/Gate_Valve_DN50.step) | 190.00 × 190.00 × 356.00 | 2,026 | 21 |
+| [Gate valve, cut in half](dn50-valves/Gate_Valve_DN50_Section.step) | 190.00 × 95.00 × 356.00 | 1,013 | 17 |
+| [Ball valve](dn50-valves/Ball_Valve_DN50.step) | 270.00 × 152.00 × 187.00 | 1,171 | 10 |
+| [Ball valve, cut in half](dn50-valves/Ball_Valve_DN50_Section.step) | 270.00 × 76.00 × 187.00 | 586 | 10 |
+| [Butterfly valve](dn50-valves/Butterfly_Valve_DN50.step) | 161.18 × 175.05 × 164.00 | 502 | 9 |
+| [All three valves in one file](dn50-valves/Industrial_Valve_Pack_DN50.step) | 290.00 × 830.05 × 356.00 | 3,700 | 40 |
+| [Quadcopter](quadcopter-450/Quadcopter_Kit_450_Assembly.step) | 499.12 × 499.12 × 252.00 | 540 | 83 |
+
+Measured on the STEP files with the Open CASCADE geometry kernel. All 222 solid bodies in these nine files pass its validity check.
+
 ## Practice parts
 
 Brackets, shafts and sheet metal from CATIA V5, and single parts from AutoCAD and SolidWorks. The files are in [practice-parts](practice-parts).
